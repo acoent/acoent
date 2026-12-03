@@ -1,16 +1,22 @@
-## Hi there 👋
+![Artem I](assets/header.svg)
 
-<!--
-**acoent/acoent** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Software Developer | Backend Engineering & Automation
 
-Here are some ideas to get you started:
+I build REST APIs with Java and Spring Boot and write Python tools that validate data and turn API responses into reports.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+- [**ExploreWithMe**](https://github.com/acoent/java-explore-with-me) — Spring Boot service for publishing and discovering events, managing participation, and moderating comments. Includes a separate statistics service.
+- [**API-to-Excel Reporting Automation**](https://github.com/acoent/api-to-excel-automation) — Python CLI that turns paginated API responses into Excel reports with a summary sheet and filterable detail rows. Includes an offline demo.
+- [**ShareIt**](https://github.com/acoent/java-shareit) — Spring Boot backend for lending and borrowing items. Handles booking approvals, item requests, and feedback after borrowing.
+- [**Product CSV Validator**](https://github.com/acoent/product-csv-validator) — Python CLI that checks product catalogs before import and exports accepted rows, rejected rows with reasons, and a JSON summary.
+
+## Technical skills
+
+- **Backend and persistence** — Java, Spring Boot, REST API development, SQL, PostgreSQL
+- **Automation and data processing** — Python, command-line tools, REST API integration, pagination, CSV validation, Excel reporting
+- **Architecture and testing** — Multi-module services, gateway and server separation, automated tests, Postman
+
+## Certification
+
+**PCAP™ — Certified Associate Python Programmer**, OpenEDG Python Institute
