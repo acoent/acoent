@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-labelledby="title">
+  <title id="title">Artem I</title>
+  <defs>
+    <clipPath id="frame">
+      <rect width="960" height="232" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="232" fill="#191b1e"/>
+    <g fill="none" stroke-width="1.25">
+      <path d="M648 232V126L774 0M695 232v-87L840 0M742 232v-68L906 0M789 232v-49L972 0M836 232v-30L1038 0" stroke="#44484f"/>
+      <path d="M742 232v-68L906 0" stroke="#777d85"/>
+      <path d="M0 193h960" stroke="#34373c"/>
+    </g>
+    <path d="M56 193h54" stroke="#a6aab0" stroke-width="2"/>
+    <text x="56" y="137" fill="#f5f5f5" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="72" letter-spacing="-2">Artem I</text>
+  </g>
+  <rect x=".75" y=".75" width="958.5" height="230.5" rx="15.25" fill="none" stroke="#5c6067" stroke-width="1.5"/>
+</svg>
